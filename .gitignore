@@ -27,12 +27,14 @@ ENV/
 
 # Environment variables
 .env
+!.env.example
 
 # IDE
 .idea/
 .vscode/
 *.swp
 *.swo
+*.iml
 
 # Logs
 *.log
@@ -51,3 +53,8 @@ alembic/versions/*.py
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# PyCharm
+*.iml
+.idea_modules/
